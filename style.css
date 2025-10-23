@@ -1,0 +1,15 @@
+html, body{
+  margin: 0;
+  font-family: 'Patrick Hand', sans-serif;
+}
+
+h3 {
+  justify-items: center;
+  text-align: center;
+  color: rgba(150, 150, 150, 0.9);
+}
+.Buttons {
+  justify-items: center;
+  text-align: center;
+  color: rgba(150, 150, 150, 0.9);
+}
